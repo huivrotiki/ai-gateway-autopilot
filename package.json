@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/gateway": "latest",
-    "ai": "^4.0.0",
+    "ai": "^6.0.168",
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
